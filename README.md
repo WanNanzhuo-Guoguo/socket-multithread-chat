@@ -100,7 +100,7 @@ Alice 发送群聊消息，Bob 接收；第三位客户端 Steve 加入后，继
 
 | Alice 接收 Steve 消息 | Bob 接收 Steve 消息 |
 | :---: | :---: |
-| <img src="screenshots/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%95%8C%E9%9D%A2/2.%E5%A4%9A%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%8F%8A%E7%BE%A4%E8%81%8A%E6%BC%94%E7%A4%BA-Alice%E6%8E%A5%E6%94%B6%E5%88%B0Steve%E7%9A%84%E7%BE%A4%E8%81%8A%E6%B6%88%E6%81%AF.png" width="100%" alt="2.多客户端连接及群聊演示-Alice接收到Steve的群聊消息.png"> | <img src="screenshots/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%95%8C%E9%9D%A2/2.%E5%A4%9A%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%8F%8A%E7%BE%A4%E8%81%8A%E6%BC%94%E7%A4%BA-Bob%E6%8E%A5%E6%94%B6%E5%88%B0Steve%E7%9A%84%E7%BE%A4%E8%81%8A%E6%B6%88%E6%81%AF.png" width="100%" alt="2.多客户端连接及群聊演示-Bob接收到Steve的群聊消息.png"> |
+| <img src="screenshots/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%95%8C%E9%9D%A2/2.%E5%A4%9A%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%8F%8A%E7%BE%A4%E8%81%8A%E6%BC%94%E7%A4%BA-Alice%E6%8E%A5%E6%94%B6%E5%88%B0Steve%E7%9A%84%E7%BE%A4%E8%81%8A%E6%B6%88%E6%81%AF.png" width="100%" alt="2.多客户端连接及群聊演示-Alice接收到Steve的群聊消息.png"> | <img src="screenshots/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%95%8C%E9%9D%A2/2.%E5%A4%9A%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BF%9E%E6%8E%A5%E5%8F%8A%E7%BE%A4%E8%81%8A%E6%BC%94%E7%A4%BA-Bob%E6%8E%A5%E6%94%B6%E5%88%B0Steve%E7%9A%84%E7%BE%A4%E8%81%8A%E6%B6%88%E6%81%AF.png" width="100%" alt="2.多客户端连接及群聊演示-Bob接受到Steve的群聊消息.png"> |
 
 ### 03 · 定向私聊与消息隔离
 
